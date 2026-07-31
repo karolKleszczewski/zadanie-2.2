@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Panel użytkownika",
+    "slug": "panel-uzytkownika",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
